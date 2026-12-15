@@ -1,0 +1,12 @@
+{
+  "pronoun": {"rule": "A pronoun replaces a noun, like he, she, it, they.", "example": "Maria is tired, so she is sleeping."},
+  "noun": {"rule": "A noun names a person, place, thing, or idea.", "example": "The dog sat in the garden."},
+  "adverb": {"rule": "An adverb describes a verb, an adjective, or another adverb, and often ends in -ly.", "example": "She spoke quietly."},
+  "verb": {"rule": "A verb shows an action or a state of being.", "example": "Birds fly. The sky is blue."},
+  "adjective": {"rule": "An adjective describes a noun.", "example": "A tall tree stood there."},
+  "preposition": {"rule": "A preposition shows position, time, or direction, like in, on, at, under.", "example": "The book is on the table."},
+  "article": {"rule": "Use a before consonant sounds, an before vowel sounds, and the for something specific.", "example": "An apple and a banana."},
+  "past tense": {"rule": "Past tense describes something that already happened. Most verbs add -ed.", "example": "I walked to school yesterday."},
+  "present tense": {"rule": "Present tense describes habits and facts. Add -s for he, she, it.", "example": "She plays cricket every day."},
+  "future tense": {"rule": "Future tense describes something that will happen. Use will plus the verb.", "example": "I will visit tomorrow."}
+}
