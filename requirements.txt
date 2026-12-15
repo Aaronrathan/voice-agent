@@ -1,0 +1,7 @@
+nltk
+numpy
+sounddevice
+SpeechRecognition
+pywin32
+feedparser
+pip install nltk numpy sounddevice SpeechRecognition pywin32 feedparser
